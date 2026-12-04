@@ -1,0 +1,24 @@
+{
+ "id": "w084",
+ "repo": "hokuzanshokohon",
+ "repository": "https://github.com/boku-kai/hokuzanshokohon",
+ "title": "北山抄 稿本",
+ "writer": "藤原公任",
+ "script": "行書",
+ "era": "平安",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [],
+ "card": {
+  "file": "card.jpg",
+  "source": "https://dl.ndl.go.jp/pid/1017892/1/79",
+  "license": "保護期間満了 (インターネット公開)",
+  "artist": "",
+  "credit": "国立国会図書館デジタルコレクション"
+ }
+}
